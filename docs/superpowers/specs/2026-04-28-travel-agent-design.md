@@ -383,7 +383,140 @@ CREATE TABLE logs (
 
 ---
 
-## 8. 日志系统
+## 8. 配置管理
+
+所有第三方 API Key 及敏感配置统一通过环境变量注入，项目提供 `.env.example` 作为模板，`.env` 列入 `.gitignore`，**绝不提交真实密钥**，保证开源安全。
+
+### 8.1 配置文件结构
+
+```
+backend/
+  .env.example     # 模板，提交到 git，所有 key 填占位符
+  .env             # 真实值，gitignore
+  config/
+    settings.py    # 统一读取入口，使用 pydantic-settings
+```
+
+### 8.2 `.env.example`
+
+```dotenv
+# ── LLM ──────────────────────────────────────────
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+# OPENAI_API_KEY=your_openai_api_key_here  # 备用
+
+# ── LangSmith（可选，不填则跳过 tracing）─────────
+LANGCHAIN_TRACING_V2=false
+LANGCHAIN_API_KEY=your_langsmith_api_key_here
+LANGCHAIN_PROJECT=awesome-trip
+
+# ── 地图 ─────────────────────────────────────────
+AMAP_API_KEY=your_amap_api_key_here          # 高德地图后端 API
+AMAP_JS_KEY=your_amap_js_key_here            # 高德地图前端 JS SDK
+
+# ── 内容搜索 ─────────────────────────────────────
+SERPER_API_KEY=your_serper_api_key_here      # Google 搜索
+
+# ── 旅游内容平台（可选，不填则降级为搜索）────────
+MAFENGWO_API_KEY=your_mafengwo_api_key_here  # 马蜂窝
+QIONGYOU_API_KEY=your_qiongyou_api_key_here  # 穷游
+DIANPING_API_KEY=your_dianping_api_key_here  # 大众点评
+
+# ── 交通 ─────────────────────────────────────────
+FLIGHTMASTER_API_KEY=your_flightmaster_api_key_here  # 航班管家
+VARIFLIGHT_API_KEY=your_variflight_api_key_here      # 飞常准
+
+# ── 酒店/预订 ─────────────────────────────────────
+CTRIP_APP_KEY=your_ctrip_app_key_here        # 携程
+CTRIP_APP_SECRET=your_ctrip_app_secret_here
+FLIGGY_APP_KEY=your_fliggy_app_key_here      # 飞猪
+FLIGGY_APP_SECRET=your_fliggy_app_secret_here
+
+# ── 数据库 ────────────────────────────────────────
+DB_HOST=localhost
+DB_PORT=3306
+DB_NAME=awesome_trip
+DB_USER=your_db_user
+DB_PASSWORD=your_db_password
+
+# ── 应用 ─────────────────────────────────────────
+SECRET_KEY=your_jwt_secret_key_here
+DEBUG=false
+```
+
+### 8.3 `config/settings.py`（统一读取入口）
+
+```python
+from pydantic_settings import BaseSettings
+from functools import lru_cache
+
+class Settings(BaseSettings):
+    # LLM
+    anthropic_api_key: str
+    # LangSmith
+    langchain_tracing_v2: bool = False
+    langchain_api_key: str = ""
+    langchain_project: str = "awesome-trip"
+    # 地图
+    amap_api_key: str
+    amap_js_key: str
+    # 搜索
+    serper_api_key: str
+    # 旅游内容（可选）
+    mafengwo_api_key: str = ""
+    qiongyou_api_key: str = ""
+    dianping_api_key: str = ""
+    # 交通
+    flightmaster_api_key: str = ""
+    variflight_api_key: str = ""
+    # 酒店
+    ctrip_app_key: str = ""
+    ctrip_app_secret: str = ""
+    fliggy_app_key: str = ""
+    fliggy_app_secret: str = ""
+    # 数据库
+    db_host: str = "localhost"
+    db_port: int = 3306
+    db_name: str = "awesome_trip"
+    db_user: str
+    db_password: str
+    # 应用
+    secret_key: str
+    debug: bool = False
+
+    class Config:
+        env_file = ".env"
+        env_file_encoding = "utf-8"
+
+@lru_cache
+def get_settings() -> Settings:
+    return Settings()
+```
+
+### 8.4 可选 Key 降级策略
+
+非必填 key 为空时，对应 Agent 自动降级，不抛异常：
+
+| Key 为空 | 降级行为 |
+|---|---|
+| `MAFENGWO_API_KEY` | 跳过马蜂窝，仅用 Google 搜索 |
+| `QIONGYOU_API_KEY` | 跳过穷游 |
+| `FLIGHTMASTER_API_KEY` | 航班 Agent 仅展示搜索链接 |
+| `CTRIP_APP_KEY` | 酒店 Agent 仅展示搜索链接 |
+| `LANGCHAIN_API_KEY` | 关闭 LangSmith tracing |
+
+### 8.5 前端配置
+
+前端 API Key（高德 JS SDK）通过 Vite 环境变量注入，同样不提交真实值：
+
+```
+frontend/
+  .env.example     # VITE_AMAP_JS_KEY=your_amap_js_key_here
+  .env             # gitignore
+```
+
+---
+
+## 9. 日志系统
 
 **双轨方案**：
 

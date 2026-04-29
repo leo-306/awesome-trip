@@ -47,7 +47,7 @@
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
 | P2-T1 | 新增后端依赖（sse-starlette, langgraph, langchain-anthropic） | ⏳ | — | — |
-| P2-T2 | Session 服务 + Chat Schema | ⏳ | — | — |
+| P2-T2 | Session 服务 + Chat Schema | ✅ | 2026-04-29 | 7c3a4b2 |
 | P2-T3 | 需求澄清 Agent（state/prompts/nodes/graph） | ⏳ | — | — |
 | P2-T4 | SSE + Chat 路由（/api/stream, /api/chat） | ⏳ | — | — |
 | P2-T5 | 前端 A2UI 渲染器 + 5 个 catalog 组件 + useSSE hook | ⏳ | — | — |
@@ -119,6 +119,7 @@
 |---|---|---|---|---|
 | 2026-04-28 | Claude | — | 初始化任务看板 | — |
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
+| 2026-04-29 | Claude | P2-T2 | Session 服务 + Chat Schema 完成，2 tests passed | 7c3a4b2 |
 
 ---
 

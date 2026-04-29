@@ -235,7 +235,24 @@ test: add booking store unit tests
 
 ---
 
-## 9. 开发环境启动
+## 9. Git Worktree 规范
+
+Worktree 目录统一放置在：`~/.claude/worktrees/awesome-trip/`
+
+```bash
+# 创建新 worktree
+git worktree add ~/.claude/worktrees/awesome-trip/{branch-name} -b {branch-name}
+
+# 列出所有 worktree
+git worktree list
+
+# 删除 worktree
+git worktree remove ~/.claude/worktrees/awesome-trip/{branch-name}
+```
+
+---
+
+## 10. 开发环境启动
 
 ```bash
 # 后端
@@ -255,7 +272,7 @@ npm run dev            # http://localhost:5173
 
 ---
 
-## 10. 禁止事项（Red Lines）
+## 11. 禁止事项（Red Lines）
 
 - ❌ 不得提交 `.env` 文件
 - ❌ 不得硬编码任何 API Key、密码、密钥

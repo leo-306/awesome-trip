@@ -46,12 +46,12 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P2-T1 | 新增后端依赖（sse-starlette, langgraph, langchain-anthropic） | ⏳ | — | — |
-| P2-T2 | Session 服务 + Chat Schema | ✅ | 2026-04-29 | 7c3a4b2 |
-| P2-T3 | 需求澄清 Agent（state/prompts/nodes/graph） | ⏳ | — | — |
-| P2-T4 | SSE + Chat 路由（/api/stream, /api/chat） | ⏳ | — | — |
-| P2-T5 | 前端 A2UI 渲染器 + 5 个 catalog 组件 + useSSE hook | ⏳ | — | — |
-| P2-T6 | 端到端联调（表单渲染 → 填写 → 提交） | ⏳ | — | — |
+| P2-T1 | 新增后端依赖（sse-starlette, langgraph, langchain-anthropic） | ✅ | 2026-04-29 | 7381767 |
+| P2-T2 | Session 服务 + Chat Schema | ✅ | 2026-04-29 | 1fbd0cc |
+| P2-T3 | 需求澄清 Agent（state/prompts/nodes/graph） | ✅ | 2026-04-29 | 128fe98 |
+| P2-T4 | SSE + Chat 路由（/api/stream, /api/chat） | ✅ | 2026-04-29 | 6f884e6 |
+| P2-T5 | 前端 A2UI 渲染器 + 5 个 catalog 组件 + useSSE hook | ✅ | 2026-04-29 | 6274104 |
+| P2-T6 | 端到端联调（表单渲染 → 填写 → 提交） | ✅ | 2026-04-29 | — |
 
 ---
 

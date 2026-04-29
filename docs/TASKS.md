@@ -46,7 +46,7 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P2-T1 | 新增后端依赖（sse-starlette, langgraph, langchain-anthropic） | 🔄 | — | — |
+| P2-T1 | 新增后端依赖（sse-starlette, langgraph, langchain-anthropic） | ✅ | 2026-04-29 | 591c0c5 |
 | P2-T2 | Session 服务 + Chat Schema | ⏳ | — | — |
 | P2-T3 | 需求澄清 Agent（state/prompts/nodes/graph） | ⏳ | — | — |
 | P2-T4 | SSE + Chat 路由（/api/stream, /api/chat） | ⏳ | — | — |
@@ -119,7 +119,7 @@
 |---|---|---|---|---|
 | 2026-04-28 | Claude | — | 初始化任务看板 | — |
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
-| 2026-04-29 | Claude | P2-T1 | 开始执行，修改 requirements.txt | (进行中) |
+| 2026-04-29 | Claude | P2-T1 | 完成，已安装 sse-starlette==2.1.3, langgraph==0.2.55, langchain-anthropic==0.1.22, langchain-core==0.2.43, tiktoken==0.8.0 | 591c0c5 |
 
 ---
 

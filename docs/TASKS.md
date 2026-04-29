@@ -62,16 +62,16 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P3-T1 | 新增依赖（httpx, aiofiles） | ⏳ | — | — |
-| P3-T2 | Scratchpad 管理器 | ⏳ | — | — |
-| P3-T3 | Serper 搜索服务 | ⏳ | — | — |
-| P3-T4 | 高德 POI 服务 | ⏳ | — | — |
-| P3-T5 | AgentMemory 持久化服务 | ⏳ | — | — |
-| P3-T6 | 内容 Agent + 动态 fork | ⏳ | — | — |
-| P3-T7 | 地点 Agent + 动态 fork | ⏳ | — | — |
-| P3-T8 | 信息收集子图组装 | ⏳ | — | — |
-| P3-T9 | 接入主 Supervisor | ⏳ | — | — |
-| P3-T10 | 全量测试 + 冒烟测试 | ⏳ | — | — |
+| P3-T1 | 新增依赖（httpx, aiofiles） | ✅ | 2026-04-29 | 4c92caf |
+| P3-T2 | Scratchpad 管理器 | ✅ | 2026-04-29 | 22c9319 |
+| P3-T3 | Serper 搜索服务 | ✅ | 2026-04-29 | 57a0b43 |
+| P3-T4 | 高德 POI 服务 | ✅ | 2026-04-29 | 0ab66d9 |
+| P3-T5 | AgentMemory 持久化服务 | ✅ | 2026-04-29 | 07937a2 |
+| P3-T6 | 内容 Agent + 动态 fork | ✅ | 2026-04-29 | — |
+| P3-T7 | 地点 Agent + 动态 fork | ✅ | 2026-04-29 | — |
+| P3-T8 | 信息收集子图组装 | ✅ | 2026-04-29 | — |
+| P3-T9 | 接入主 Supervisor | ✅ | 2026-04-29 | — |
+| P3-T10 | 全量测试 + 冒烟测试 | ✅ | 2026-04-29 | 02414b8 |
 
 ---
 
@@ -121,6 +121,7 @@
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
 <<<<<<< HEAD
 | 2026-04-29 | Claude | P2-T1~T6 | Plan 2 全部完成，18 tests passed，前端 build 无报错 | 99b2ae7 |
+| 2026-04-29 | Claude | P3-T1~T10 | Plan 3 全部完成，33 tests passed，bcrypt 兼容性修复 | 02414b8 |
 
 ---
 

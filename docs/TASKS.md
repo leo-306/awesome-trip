@@ -98,16 +98,16 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P5-T1 | 预订持久化服务（BookingStore） | ⏳ | — | — |
-| P5-T2 | 航班 Agent（搜索聚合 + 跳转链接） | ⏳ | — | — |
-| P5-T3 | 火车 Agent（12306 搜索 + 跳转） | ⏳ | — | — |
-| P5-T4 | 酒店 Agent（携程/飞猪搜索 + 跳转） | ⏳ | — | — |
-| P5-T5 | 预订子图组装（三者并行） | ⏳ | — | — |
-| P5-T6 | 预订 API（GET bookings + PATCH confirm） | ⏳ | — | — |
-| P5-T7 | 用户记忆总结 Agent（异步 BackgroundTasks） | ⏳ | — | — |
-| P5-T8 | LangSmith tracing 接入 | ⏳ | — | — |
-| P5-T9 | Supervisor 接入完整子图 | ⏳ | — | — |
-| P5-T10 | 全链路端到端测试 | ⏳ | — | — |
+| P5-T1 | 预订持久化服务（BookingStore） | ✅ | 2026-04-29 | f8477db |
+| P5-T2 | 航班 Agent（搜索聚合 + 跳转链接） | ✅ | 2026-04-29 | 770e677 |
+| P5-T3 | 火车 Agent（12306 搜索 + 跳转） | ✅ | 2026-04-29 | 48952a0 |
+| P5-T4 | 酒店 Agent（携程/飞猪搜索 + 跳转） | ✅ | 2026-04-29 | 2e4265b |
+| P5-T5 | 预订子图组装（三者并行） | ✅ | 2026-04-29 | 8b67d86 |
+| P5-T6 | 预订 API（GET bookings + PATCH confirm） | ✅ | 2026-04-29 | 0a1c086 |
+| P5-T7 | 用户记忆总结 Agent（异步 BackgroundTasks） | ✅ | 2026-04-29 | e764669 |
+| P5-T8 | LangSmith tracing 接入 | ✅ | 2026-04-29 | 72d5381 |
+| P5-T9 | Supervisor 接入完整子图 | ✅ | 2026-04-29 | 3d488ce |
+| P5-T10 | 全链路端到端测试 | ✅ | 2026-04-29 | — |
 
 ---
 
@@ -122,6 +122,7 @@
 | 2026-04-29 | Claude | P2-T1~T6 | Plan 2 全部完成，18 tests passed，前端 build 无报错 | 99b2ae7 |
 | 2026-04-29 | Claude | P3-T1~T10 | Plan 3 全部完成，33 tests passed，bcrypt 兼容性修复 | 02414b8 |
 | 2026-04-29 | Claude | P4-T1~T6 | Plan 4 全部完成，43 tests passed，前端 build 无报错 | 5ad7e6e |
+| 2026-04-29 | Claude | P5-T1~T10 | Plan 5 全部完成，57 tests passed | 3d488ce |
 
 ---
 

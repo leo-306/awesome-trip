@@ -82,10 +82,10 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P4-T1 | 行程持久化服务（ItineraryStore） | ⏳ | — | — |
-| P4-T2 | 行程规划 Agent（state/prompts/nodes/graph） | ⏳ | — | — |
-| P4-T3 | 行程 API（GET /api/trips/{id}/itinerary） | ⏳ | — | — |
-| P4-T4 | 行程编辑 Agent（state/nodes/graph） | ⏳ | — | — |
+| P4-T1 | 行程持久化服务（ItineraryStore） | ✅ | 2026-04-29 | — |
+| P4-T2 | 行程规划 Agent（state/prompts/nodes/graph） | ✅ | 2026-04-29 | — |
+| P4-T3 | 行程 API（GET /api/trips/{id}/itinerary） | ✅ | 2026-04-29 | — |
+| P4-T4 | 行程编辑 Agent（state/nodes/graph） | ✅ | 2026-04-29 | — |
 | P4-T5 | 前端 ItineraryCard + ItineraryMapView + itineraryStore | ⏳ | — | — |
 | P4-T6 | 全量测试验证 | ⏳ | — | — |
 

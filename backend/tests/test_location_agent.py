@@ -22,6 +22,6 @@ def test_location_fork_writes_scratchpad(mock_sp, mock_amap):
 
     result = location_fork_node(make_input("大理古城"))
 
-    assert result["zone_name"] == "大理古城"
-    assert len(result["results"]) == 1
+    assert result["location_results"][0]["zone_name"] == "大理古城"
+    assert len(result["location_results"][0]["results"]) == 1
     mock_sp.append.assert_called_once()

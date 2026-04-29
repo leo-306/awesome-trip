@@ -26,4 +26,4 @@ def location_fork_node(input: ZoneSearchInput) -> Dict:
 
     scratchpad.append(session_id, "location_agent", "\n".join(summary_lines) + "\n")
 
-    return {"zone_name": zone, "results": pois}
+    return {"location_results": [{"zone_name": zone, "results": pois}]}

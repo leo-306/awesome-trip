@@ -14,7 +14,7 @@ def init_location_scratchpad(state: InfoCollectionState) -> Dict:
         f"# {state['destination']} POI 收集\n\n## 已收集\n\n## 待收集\n"
         + "\n".join(f"- [ ] {z}" for z in state["zones"]) + "\n"
     )
-    return {}
+    return {"location_results": []}
 
 
 def fork_location_search(state: InfoCollectionState) -> List[Send]:

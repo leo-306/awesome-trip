@@ -34,4 +34,4 @@ def content_fork_node(input: ZoneSearchInput) -> Dict:
 
     scratchpad.append(session_id, "content_agent", "\n".join(summary_lines) + "\n")
 
-    return {"zone_name": zone, "results": all_results}
+    return {"content_results": [{"zone_name": zone, "results": all_results}]}

@@ -4,6 +4,8 @@ import { DateRangePicker } from "./catalog/DateRangePicker";
 import { NumberStepper } from "./catalog/NumberStepper";
 import { BudgetSlider } from "./catalog/BudgetSlider";
 import { MultiSelect } from "./catalog/MultiSelect";
+import { ItineraryCard } from "./catalog/ItineraryCard";
+import { ItineraryMapView } from "./catalog/ItineraryMapView";
 
 const CATALOG: Record<string, React.ComponentType<Record<string, unknown>>> = {
   LocationInput: LocationInput as unknown as React.ComponentType<Record<string, unknown>>,
@@ -11,6 +13,8 @@ const CATALOG: Record<string, React.ComponentType<Record<string, unknown>>> = {
   NumberStepper: NumberStepper as unknown as React.ComponentType<Record<string, unknown>>,
   BudgetSlider: BudgetSlider as unknown as React.ComponentType<Record<string, unknown>>,
   MultiSelect: MultiSelect as unknown as React.ComponentType<Record<string, unknown>>,
+  ItineraryCard: ItineraryCard as unknown as React.ComponentType<Record<string, unknown>>,
+  ItineraryMapView: ItineraryMapView as unknown as React.ComponentType<Record<string, unknown>>,
 };
 
 interface A2UIComponent {

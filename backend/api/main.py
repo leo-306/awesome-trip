@@ -2,6 +2,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from api.routes import auth
 from api.routes import chat as chat_router
+from api.routes import itinerary as itinerary_router
 
 app = FastAPI(title="Awesome Trip API", version="0.1.0")
 
@@ -15,6 +16,7 @@ app.add_middleware(
 
 app.include_router(auth.router, prefix="/api")
 app.include_router(chat_router.router, prefix="/api")
+app.include_router(itinerary_router.router, prefix="/api")
 
 
 @app.get("/health")

@@ -50,7 +50,7 @@
 | P2-T2 | Session 服务 + Chat Schema | ⏳ | — | — |
 | P2-T3 | 需求澄清 Agent（state/prompts/nodes/graph） | ✅ | 2026-04-29 | 128fe98 |
 | P2-T4 | SSE + Chat 路由（/api/stream, /api/chat） | ✅ | 2026-04-29 | 6f884e6 |
-| P2-T5 | 前端 A2UI 渲染器 + 5 个 catalog 组件 + useSSE hook | ✅ | 2026-04-29 | — |
+| P2-T5 | 前端 A2UI 渲染器 + 5 个 catalog 组件 + useSSE hook | ✅ | 2026-04-29 | 6274104 |
 | P2-T6 | 端到端联调（表单渲染 → 填写 → 提交） | ⏳ | — | — |
 
 ---

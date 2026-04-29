@@ -62,7 +62,7 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P3-T1 | 新增依赖（httpx, aiofiles） | ⏳ | — | — |
+| P3-T1 | 新增依赖（httpx, aiofiles） | ✅ | 2026-04-29 | — |
 | P3-T2 | Scratchpad 管理器 | ⏳ | — | — |
 | P3-T3 | Serper 搜索服务 | ⏳ | — | — |
 | P3-T4 | 高德 POI 服务 | ⏳ | — | — |
@@ -119,7 +119,6 @@
 |---|---|---|---|---|
 | 2026-04-28 | Claude | — | 初始化任务看板 | — |
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
-<<<<<<< HEAD
 | 2026-04-29 | Claude | P2-T1~T6 | Plan 2 全部完成，18 tests passed，前端 build 无报错 | 99b2ae7 |
 
 ---

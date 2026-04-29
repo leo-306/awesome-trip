@@ -17,3 +17,4 @@ langgraph==0.2.55
 langchain-anthropic==0.1.22
 langchain-core==0.2.43
 tiktoken==0.8.0
+aiofiles==24.1.0

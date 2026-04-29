@@ -30,12 +30,12 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P1-T1 | 后端项目初始化（requirements.txt, .env.example） | ⏳ | — | — |
-| P1-T2 | 配置管理模块（pydantic-settings） | ⏳ | — | — |
-| P1-T3 | 数据库模型（User/Trip/Session/AgentMemory/Log） | ⏳ | — | — |
-| P1-T4 | 用户认证（注册/登录/JWT/me 接口） | ⏳ | — | — |
-| P1-T5 | 前端脚手架（Vite + React + Zustand + axios） | ⏳ | — | — |
-| P1-T6 | 联调验证（health + register + login curl 测试） | ⏳ | — | — |
+| P1-T1 | 后端项目初始化（requirements.txt, .env.example） | ✅ | 2026-04-29 | f23b365 |
+| P1-T2 | 配置管理模块（pydantic-settings） | ✅ | 2026-04-29 | 81febfd |
+| P1-T3 | 数据库模型（User/Trip/Session/AgentMemory/Log） | ✅ | 2026-04-29 | da13699 |
+| P1-T4 | 用户认证（注册/登录/JWT/me 接口） | ✅ | 2026-04-29 | 671dca1 |
+| P1-T5 | 前端脚手架（Vite + React + Zustand + axios） | ✅ | 2026-04-29 | 9d02d4e |
+| P1-T6 | 联调验证（health + register + login curl 测试） | ✅ | 2026-04-29 | 9d02d4e |
 
 ---
 
@@ -118,6 +118,7 @@
 | 时间 | 操作者 | Task | 变更 | Commit |
 |---|---|---|---|---|
 | 2026-04-28 | Claude | — | 初始化任务看板 | — |
+| 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
 
 ---
 

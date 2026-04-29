@@ -62,8 +62,8 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P3-T1 | 新增依赖（httpx, aiofiles） | ✅ | 2026-04-29 | — |
-| P3-T2 | Scratchpad 管理器 | ⏳ | — | — |
+| P3-T1 | 新增依赖（httpx, aiofiles） | ✅ | 2026-04-29 | 4c92caf |
+| P3-T2 | Scratchpad 管理器 | ✅ | 2026-04-29 | — |
 | P3-T3 | Serper 搜索服务 | ⏳ | — | — |
 | P3-T4 | 高德 POI 服务 | ⏳ | — | — |
 | P3-T5 | AgentMemory 持久化服务 | ⏳ | — | — |

@@ -51,7 +51,7 @@
 | P2-T3 | 需求澄清 Agent（state/prompts/nodes/graph） | ✅ | 2026-04-29 | 128fe98 |
 | P2-T4 | SSE + Chat 路由（/api/stream, /api/chat） | ✅ | 2026-04-29 | 6f884e6 |
 | P2-T5 | 前端 A2UI 渲染器 + 5 个 catalog 组件 + useSSE hook | ✅ | 2026-04-29 | 6274104 |
-| P2-T6 | 端到端联调（表单渲染 → 填写 → 提交） | ✅ | 2026-04-29 | — |
+| P2-T6 | 端到端联调（表单渲染 → 填写 → 提交） | ✅ | 2026-04-29 | 99b2ae7 |
 
 ---
 
@@ -119,7 +119,8 @@
 |---|---|---|---|---|
 | 2026-04-28 | Claude | — | 初始化任务看板 | — |
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
-| 2026-04-29 | Claude | P2-T2 | Session 服务 + Chat Schema 完成，2 tests passed | 7c3a4b2 |
+<<<<<<< HEAD
+| 2026-04-29 | Claude | P2-T1~T6 | Plan 2 全部完成，18 tests passed，前端 build 无报错 | 99b2ae7 |
 
 ---
 

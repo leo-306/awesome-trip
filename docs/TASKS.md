@@ -119,7 +119,6 @@
 |---|---|---|---|---|
 | 2026-04-28 | Claude | — | 初始化任务看板 | — |
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
-<<<<<<< HEAD
 | 2026-04-29 | Claude | P2-T1~T6 | Plan 2 全部完成，18 tests passed，前端 build 无报错 | 99b2ae7 |
 | 2026-04-29 | Claude | P3-T1~T10 | Plan 3 全部完成，33 tests passed，bcrypt 兼容性修复 | 02414b8 |
 

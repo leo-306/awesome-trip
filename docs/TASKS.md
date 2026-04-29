@@ -82,12 +82,12 @@
 
 | Task | 描述 | 状态 | 完成时间 | Commit |
 |---|---|---|---|---|
-| P4-T1 | 行程持久化服务（ItineraryStore） | ⏳ | — | — |
-| P4-T2 | 行程规划 Agent（state/prompts/nodes/graph） | ⏳ | — | — |
-| P4-T3 | 行程 API（GET /api/trips/{id}/itinerary） | ⏳ | — | — |
-| P4-T4 | 行程编辑 Agent（state/nodes/graph） | ⏳ | — | — |
-| P4-T5 | 前端 ItineraryCard + ItineraryMapView + itineraryStore | ⏳ | — | — |
-| P4-T6 | 全量测试验证 | ⏳ | — | — |
+| P4-T1 | 行程持久化服务（ItineraryStore） | ✅ | 2026-04-29 | — |
+| P4-T2 | 行程规划 Agent（state/prompts/nodes/graph） | ✅ | 2026-04-29 | — |
+| P4-T3 | 行程 API（GET /api/trips/{id}/itinerary） | ✅ | 2026-04-29 | — |
+| P4-T4 | 行程编辑 Agent（state/nodes/graph） | ✅ | 2026-04-29 | — |
+| P4-T5 | 前端 ItineraryCard + ItineraryMapView + itineraryStore | ✅ | 2026-04-29 | 5ad7e6e |
+| P4-T6 | 全量测试验证 | ✅ | 2026-04-29 | — |
 
 ---
 
@@ -121,6 +121,7 @@
 | 2026-04-29 | Claude | P1-T1~T6 | Plan 1 全部完成，11 tests passed，app import 正常 | 9d02d4e |
 | 2026-04-29 | Claude | P2-T1~T6 | Plan 2 全部完成，18 tests passed，前端 build 无报错 | 99b2ae7 |
 | 2026-04-29 | Claude | P3-T1~T10 | Plan 3 全部完成，33 tests passed，bcrypt 兼容性修复 | 02414b8 |
+| 2026-04-29 | Claude | P4-T1~T6 | Plan 4 全部完成，43 tests passed，前端 build 无报错 | 5ad7e6e |
 
 ---
 

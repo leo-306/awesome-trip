@@ -1,6 +1,6 @@
 import asyncio
 import json
-from fastapi import APIRouter, Depends, HTTPException, Request
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException, Request
 from fastapi.responses import StreamingResponse
 from sqlalchemy.orm import Session
 from api.deps import get_db, get_current_user
@@ -9,6 +9,7 @@ from schemas.chat import ChatRequest
 from services.session import create_session, get_session, get_user_memories
 from agents.clarification.graph import clarification_graph
 from agents.clarification.state import ClarificationState
+from agents.user_memory.agent import run_user_memory_agent
 
 router = APIRouter(tags=["chat"])
 
@@ -70,6 +71,7 @@ async def stream(
 async def chat(
     session_id: str,
     req: ChatRequest,
+    background_tasks: BackgroundTasks,
     db: Session = Depends(get_db),
     current_user: User = Depends(get_current_user),
 ):
@@ -110,5 +112,13 @@ async def chat(
 
     if result["is_complete"]:
         await queue.put({"event": "agent_status", "data": {"node": "clarification_done"}})
+
+    background_tasks.add_task(
+        run_user_memory_agent,
+        db=db,
+        user_id=current_user.id,
+        session_id=session_id,
+        conversation=f"用户：{req.message}",
+    )
 
     return {"status": "ok", "is_complete": result["is_complete"]}
